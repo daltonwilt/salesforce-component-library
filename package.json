@@ -33,5 +33,14 @@
     "**/lwc/**": [
       "sfdx-lwc-jest -- --bail --findRelatedTests --passWithNoTests"
     ]
+  },
+  "overrides": {
+    "@babel/core": "^7.29.6",
+    "@lwc/eslint-plugin-lwc": {
+      "minimatch": "^11.0.8"
+    },
+    "diffable-html": {
+      "htmlparser2": "^12.0.0"
+    }
   }
 }
